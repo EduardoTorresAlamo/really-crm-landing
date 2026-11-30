@@ -22,3 +22,8 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# Local working notes (not part of the project)
+REVIEW_FINDINGS.md
+landing-plan.md
+.audit/
